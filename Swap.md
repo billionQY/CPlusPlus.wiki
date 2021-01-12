@@ -1,5 +1,5 @@
 ```
-// 模板类
+// 模板函数
 template <class T>
 void swap(T &a, T &b)
 {
